@@ -1,0 +1,34 @@
+# Compiled / Build artifacts
+smart-city-management/backend/target/
+backend/target/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Frontend dependencies & build
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+application-local.properties
+
+# Uploaded runtime files & local H2 dev DB
+uploads/
+backend/uploads/
+data/
+backend/data/
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
